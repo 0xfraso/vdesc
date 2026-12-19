@@ -5,7 +5,7 @@ Pointers for agents working in this repository.
 ## Commands
 
 ```bash
-cd /home/fraso/video-describer          # config.toml, .env keys and out/ all resolve against CWD
+cd /home/fraso/vdesc                    # config.toml, .env keys and out/ all resolve against CWD
 .venv/bin/vdesc ...                     # CLI (not on PATH; venv binary is the only entry point)
 .venv/bin/python -m pytest -q           # 26 unit tests — run before committing anything
 .venv/bin/vdesc doctor --probe          # tiny live requests against all three providers

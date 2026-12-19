@@ -1,4 +1,4 @@
-# vdesc (`vdesc`)
+# vdesc
 
 A slim video-description pipeline distilled from the VideoAgent project: produce an
 exhaustive, code-faithful markdown breakdown of a technical video from two evidence
